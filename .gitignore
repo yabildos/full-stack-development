@@ -1,0 +1,11 @@
+.direnv/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+result
+.gradle/
+build/
+.mariadb/

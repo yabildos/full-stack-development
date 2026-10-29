@@ -1,6 +1,6 @@
 # Full Stack Development with Spring Boot 3 and React
 
-Учебный проект по книге *Full Stack Development with Spring Boot 3 and React, Fourth Edition*. Сейчас в репозитории находится приложение `cardatabase` с материалом до главы 5 включительно.
+Учебный проект по книге *Full Stack Development with Spring Boot 3 and React, Fourth Edition*. В репозитории находятся Spring Boot приложение `cardatabase` и frontend React, созданный в главе 7.
 
 ## Прогресс
 
@@ -11,16 +11,21 @@
 | 3 | Сущности `Car` и `Owner`, репозитории Spring Data JPA, работа с MariaDB |
 | 4 | REST контроллер, CRUD и поиск через Spring Data REST, документация OpenAPI |
 | 5 | Пользователи в базе, Spring Security, вход с JWT, защищённый API и CORS |
+| 6 | JUnit-тесты контекста, репозитория владельцев и JWT-входа; пример TDD для сервиса сообщений |
+| 7 | Среда frontend: Node.js/npm, React на Vite 4.3, запуск и изменение заголовка на `Hello React`; инструкции по VS Code и React Developer Tools |
 
-Отдельных отчётов по лабораторным работам в репозитории пока нет. Исходный код отражает итоговое состояние главы 5, а не отдельные снимки после каждой главы.
+Материалы описывают итоговое состояние backend после главы 6 и frontend после главы 7, а не отдельные снимки кода после каждой главы.
 
 ## Структура
 
 ```text
 docs/
   chapter-05.md        Шаги и проверка главы 5
+  chapter-06.md        Тесты и проверка главы 6
+  chapter-07.md        Настройка frontend и практическая часть главы 7
   development.md       Инструкция для разработки
   reference/            PDF книги
+frontend/               React-приложение на Vite
 gradle/wrapper/         Gradle Wrapper
 src/main/               Код и настройки приложения
 src/test/               Тесты
@@ -100,3 +105,7 @@ curl http://localhost:8080/api/cars \
 Разделы книги о правилах доступа по ролям и OAuth2 объясняют возможные варианты, но не добавляют их в итоговое приложение главы 5.
 
 Краткая карта шагов главы и проверок: [глава 5](docs/chapter-05.md).
+
+Тесты и краткое описание реализации: [глава 6](docs/chapter-06.md).
+
+Настройка и запуск React-приложения: [глава 7](docs/chapter-07.md).

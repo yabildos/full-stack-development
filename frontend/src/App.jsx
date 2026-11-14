@@ -1,5 +1,8 @@
+import TypeScriptDemo from './TypeScriptDemo.tsx'
+import './App.css'
+
 function App() {
-  return <h1>Hello React</h1>
+  return <TypeScriptDemo />
 }
 
 export default App

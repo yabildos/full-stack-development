@@ -19,6 +19,7 @@
           nixd
           jdk17
           jdt-language-server
+          nodejs
           gradle
           just
           mariadb

@@ -1,30 +1,93 @@
-#root { max-width: 1000px; margin: 0 auto; padding: 2rem; text-align: center; }
-.typescript-form {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  width: min(100%, 420px);
-  margin: 0 auto;
-  padding: 2rem;
-  border: 1px solid #d9deea;
-  border-radius: 10px;
-  background: white;
-  box-shadow: 0 2px 8px rgb(30 50 80 / 8%);
-}
-.typescript-form label { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
-h1, h2, h3 { margin-top: 0; }
-.demo-card {
-  margin: 1rem 0;
-  padding: 1rem;
-  border: 1px solid #d9deea;
-  border-radius: 10px;
-  background: white;
-  box-shadow: 0 2px 8px rgb(30 50 80 / 8%);
-  text-align: center;
-}
-.demo-card form { display: grid; justify-items: center; gap: 0.35rem; margin-top: 0.75rem; }
-label { display: block; }
-ul { padding-left: 0; list-style-position: inside; }
-table { width: 100%; margin-top: 1rem; border-collapse: collapse; }
-td { padding: 0.5rem; border-bottom: 1px solid #d9deea; }
+#root { max-width: 1200px; margin: 0 auto; padding: 24px 28px 48px; }
+main { min-height: calc(100vh - 48px); }
+nav { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; border-bottom: 1px solid #222; padding-bottom: 16px; }
+nav button, nav a { color: #000; background: #fff; border: 1px solid #222; border-radius: 4px; padding: 12px 20px; text-decoration: none; transition: .15s ease; }
+nav button:hover, nav a:hover { color: #fff; background: #000; }
+header { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #ddd; }
+header h1 { margin: 0 0 4px; font-size: 2rem; font-weight: 600; } header p { margin: 0; color: #777; }
+section > p { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+button, input, select { border: 1px solid #000; border-radius: 3px; padding: 10px 13px; background: #fff; color: #000; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+button:hover { color: #fff; border-color: #000; background: #000; }
+button:disabled { cursor: wait; opacity: .5; }
+table { width: 100%; margin-top: 16px; border-collapse: collapse; background: #fff; }
+th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #ddd; } th { color: #000; background: #f5f5f5; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.dialog { width: min(420px, calc(100vw - 32px)); padding: 28px; background: #fff; border: 1px solid #000; border-radius: 3px; } .dialog h2 { margin: 0 0 22px; font-size: 1.25rem; font-weight: 600; } .dialog label { display: grid; gap: 8px; margin-bottom: 14px; color: #000; font-size: .85rem; } .dialog input { width: 100%; }
+.overlay { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 16px; background: #0005; }
+.notice { position: fixed; right: 24px; bottom: 24px; z-index: 20; color: #fff; background: #000; border-color: #000; }
+.ag-theme-alpine { margin-top: 16px; }
+.chapter-nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 32px; padding: 0 0 20px; border-bottom: 1px solid #222; }
+.chapter-nav a, .chapter-nav button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; color: #000; background: #fff; border: 1px solid #222; border-radius: 4px; padding: 12px 20px; font: inherit; font-size: 1rem; text-decoration: none; }
+.chapter-nav a:hover { color: #fff; background: #000; }
+.MuiAppBar-root { color: #000 !important; background: #fff !important; box-shadow: none !important; border-bottom: 1px solid #000 !important; }
+.MuiToolbar-root { min-height: 56px !important; padding: 0 16px !important; }
+.MuiTypography-root { color: #000 !important; }
+.MuiButton-root { margin: 4px !important; color: #000 !important; text-transform: none !important; border-radius: 3px !important; }
+.MuiButton-contained { color: #fff !important; background: #000 !important; box-shadow: none !important; }
+.MuiButton-contained:hover { background: #333 !important; }
+.MuiDialog-paper { border: 1px solid #000 !important; border-radius: 3px !important; box-shadow: none !important; }
+.MuiDataGrid-panel { border: 1px solid #000 !important; border-radius: 3px !important; box-shadow: none !important; }
+.MuiDataGrid-panel .MuiSwitch-switchBase.Mui-checked { color: #000 !important; }
+.MuiDataGrid-panel .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track { background-color: #000 !important; }
+.MuiDataGrid-panel .MuiSwitch-track { background-color: #aaa !important; }
+.MuiDataGrid-panel .MuiIconButton-root, .MuiDataGrid-toolbarContainer .MuiIconButton-root { color: #000 !important; }
+.MuiDataGrid-panel input { border: 0; border-bottom: 1px solid #000; border-radius: 0; }
+.react-date-picker__inputGroup { padding: 2px 4px; }
+.react-date-picker__button { margin: 0 !important; border: 0 !important; padding: 4px !important; }
+.react-date-picker__button svg { stroke: #000 !important; }
+.react-calendar__tile { margin: 1px !important; padding: 8px 4px !important; }
+.react-calendar__tile--active { background: #000 !important; color: #fff !important; }
+.MuiButton-root { margin: 4px; text-transform: none; border-radius: 3px; }
+.MuiDialogActions-root { gap: 8px; padding: 16px 24px; }
+.MuiTextField-root { margin: 4px 0; }
+.MuiAppBar-root { color: #000; background: #fff; box-shadow: none; border-bottom: 1px solid #000; }
+.MuiToolbar-root { min-height: 56px; padding: 0 16px; }
+.MuiTypography-root { color: #000; }
+.MuiButton-contained { color: #fff; background: #000; box-shadow: none; }
+.MuiButton-contained:hover { background: #333; box-shadow: none; }
+.MuiDialog-paper { border: 1px solid #000; border-radius: 3px; box-shadow: none; }
+.MuiDialogTitle-root { padding: 20px 24px 8px; font-size: 1.2rem; }
+.MuiDialogContent-root { padding: 8px 24px 16px; }
+.MuiOutlinedInput-root { border-radius: 3px; }
+.MuiOutlinedInput-notchedOutline { border-color: #aaa; }
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline { border-color: #000; }
+.MuiDataGrid-root { margin-top: 16px; border: 1px solid #000; border-radius: 3px; color: #000; background: #fff; }
+.MuiDataGrid-columnHeaders { background: #f5f5f5; border-bottom: 1px solid #000; }
+.MuiDataGrid-cell { border-bottom-color: #ddd; justify-content: center; text-align: center; }
+.MuiDataGrid-columnHeaderTitle { text-align: center; }
+.MuiDataGrid-footerContainer { border-top: 1px solid #ddd; }
+.MuiDataGrid-toolbarContainer { gap: 8px; padding: 8px; border-bottom: 1px solid #ddd; }
+.MuiDataGrid-toolbarContainer button { color: #000; }
+.ag-theme-alpine { --ag-background-color: #fff; --ag-foreground-color: #000; --ag-header-background-color: #f5f5f5; --ag-header-foreground-color: #000; --ag-border-color: #ddd; --ag-row-border-color: #e5e5e5; --ag-font-family: inherit; --ag-font-size: 14px; border: 1px solid #000; border-radius: 3px; }
+.ag-theme-alpine .grid-action { margin: 0; padding: 5px 8px; white-space: nowrap; }
+.ag-theme-alpine .ag-cell { padding-left: 10px; padding-right: 10px; }
+.ag-theme-alpine .ag-cell-wrapper { width: 100%; }
+.ag-theme-alpine .ag-header-cell-label { justify-content: center; }
+.ag-theme-alpine .ag-cell .grid-action { width: 100%; min-width: 96px; overflow: hidden; text-overflow: ellipsis; }
+.react-date-picker { display: inline-flex; margin: 0; }
+.date-picker-wrap { display: inline-block; margin: 12px 0; padding: 0; }
+.react-date-picker__wrapper { width: fit-content; height: 48px; border: 1px solid #222; border-radius: 4px; padding: 8px 13px; background: #fff; color: #000; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.react-date-picker__wrapper:hover { border-color: #000; background: #000; color: #fff; }
+.react-date-picker__wrapper:hover .react-date-picker__inputGroup__input,
+.react-date-picker__wrapper:hover .react-date-picker__inputGroup__divider { color: #fff; }
+.react-calendar { border: 1px solid #000; border-radius: 3px; box-shadow: none; }
+.react-calendar button { border: 0; border-radius: 0; }
+.content-card { margin-top: 8px; padding-top: 1px; }
+.weather-page { padding-top: 4px; }
+.content-card h2, .component-page h2, section h2 { margin: 24px 0; font-size: 2rem; line-height: 1.25; font-weight: 600; }
+.component-page { padding-top: 4px; }
+.search-row { display: flex; gap: 10px; align-items: center; max-width: 620px; }
+.search-row input { flex: 1; min-width: 0; }
+.search-row button { flex: 0 0 auto; }
+.MuiContainer-root { padding-left: 0 !important; padding-right: 0 !important; }
+.MuiAppBar-root { margin-bottom: 28px !important; }
+.MuiButton-root { min-height: 48px; padding: 12px 20px !important; font: inherit !important; font-size: 1rem !important; line-height: 1.2 !important; border-radius: 4px !important; transition: background-color .15s ease, color .15s ease, border-color .15s ease !important; }
+.MuiButton-outlined { color: #000 !important; border: 1px solid #000 !important; background: #fff !important; }
+.MuiButton-outlined:hover, .MuiButton-outlined:focus { color: #fff !important; border-color: #000 !important; background: #000 !important; }
+.MuiButton-contained, .MuiButton-contained:hover, .MuiButton-contained:focus { border: 1px solid #000 !important; }
+.MuiButton-root:focus-visible { outline: 2px solid #000 !important; outline-offset: 2px; }
+.MuiDataGrid-root { margin-top: 24px; }
+.MuiAlert-root { margin: 16px 0; }
+.date-picker-wrap { margin-top: 0; }
+.component-page .date-picker-title { margin-bottom: 24px; }
+.component-page .MuiButton-root { margin: 0 0 20px !important; }
+@media (max-width: 700px) { #root { padding: 16px 12px; } nav { gap: 8px; margin-bottom: 24px; } th, td { padding: 10px 8px; font-size: .8rem; } table { display: block; overflow-x: auto; white-space: nowrap; } }

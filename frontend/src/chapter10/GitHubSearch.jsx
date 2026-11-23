@@ -1,0 +1,3 @@
+import { useState } from 'react'
+import axios from 'axios'
+export default function GitHubSearch() { const [term, setTerm] = useState(''); const [items, setItems] = useState([]); const fetchRepos = () => axios.get('https://api.github.com/search/repositories', { params: { q: term || 'react' } }).then(({ data }) => setItems(data.items)); return <section className="content-card"><h2>GitHub repositories</h2><div className="search-row"><input aria-label="Repository search" placeholder="Search repositories" value={term} onChange={e => setTerm(e.target.value)} /><button onClick={fetchRepos}>Fetch</button></div><ul>{items.map(item => <li key={item.id}><a href={item.html_url}>{item.full_name}</a></li>)}</ul></section> }

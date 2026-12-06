@@ -17,6 +17,6 @@ class CardatabaseApplicationTests {
 
     @Test
     void contextLoads() {
-        assertThat(controller).isNull();
+        assertThat(controller).isNotNull();
     }
 }
